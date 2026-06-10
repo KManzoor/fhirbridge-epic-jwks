@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "n": "v4Bq0S9vo1TyIQE9d2249BKvrcMNTxxWo_tBoWEon9MaFIyC4ckUvQiifgl8T8D6vFaPT0LHvnNre8HkoDI_r9q_I5c66ZE6KTIqROzX0RtBCKVXHgH64lKfnqbU2hn_laHCQ7SLo8aI81iVY-KK3buyDq-wG6Y5Vtr97JT9FKA6KP166vmJaAonI2Mcx8yDUIOdhrIherWzEChWNh0azQWx7ihz03XC7gkkoTDTIoYs13lxopax0KyEEZYlUGgurjcgEuPSfv5etFYD6oPP8WJWJfH4irJYfDVa2C7qpjUO_kWkjys-ckFZC3hFSAY75jGa7h6Ey2y0OnsozLmvPw",
+      "e": "AQAB",
+      "kid": "basicpatientapptest-nonprod-20260610",
+      "use": "sig",
+      "alg": "RS384"
+    }
+  ]
+}
